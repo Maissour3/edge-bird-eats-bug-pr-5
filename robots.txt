@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bird-eats-bug-pr-5.onrender.com/sitemap.xml
